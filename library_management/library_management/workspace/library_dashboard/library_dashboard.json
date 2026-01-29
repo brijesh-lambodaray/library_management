@@ -1,0 +1,55 @@
+{
+ "charts": [
+  {
+   "chart_name": "Books by Status",
+   "label": "Books by Status"
+  }
+ ],
+ "content": "[{\"id\":\"5gThy9wQ05\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Library Dashboard</span>\",\"col\":12}},{\"id\":\"iRhWKxA9B1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Issue a Book\",\"col\":3}},{\"id\":\"UEGT6wibGU\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Books by Status\",\"col\":12}},{\"id\":\"g3dLw9XtC_\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Books\",\"col\":4}},{\"id\":\"_u50rDoy2-\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Register Member\",\"col\":3}}]",
+ "creation": "2026-01-21 12:02:40.491199",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Library Dashboard",
+ "links": [],
+ "modified": "2026-01-22 16:14:28.312560",
+ "modified_by": "Administrator",
+ "module": "Library Management",
+ "name": "Library Dashboard",
+ "number_cards": [
+  {
+   "label": "Total Books",
+   "number_card_name": "Total Books"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 28.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Issue a Book",
+   "link_to": "Library Transaction",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Register Member",
+   "link_to": "Library Member",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Library Dashboard"
+}

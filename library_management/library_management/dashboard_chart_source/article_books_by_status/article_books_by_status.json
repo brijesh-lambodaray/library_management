@@ -1,0 +1,13 @@
+{
+ "creation": "2026-01-21 13:43:19.823516",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart Source",
+ "idx": 0,
+ "modified": "2026-01-21 13:43:19.823516",
+ "modified_by": "Administrator",
+ "module": "Library Management",
+ "name": "Article Books by Status",
+ "owner": "Administrator",
+ "source_name": "Article Books by Status",
+ "timeseries": 0
+}
